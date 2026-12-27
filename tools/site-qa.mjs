@@ -14,6 +14,7 @@ const requiredPages = [
   "portfolio/projects/trade-core-custom-business.html",
   "portfolio/projects/morsebound.html",
   "portfolio/projects/ette-planner.html",
+  "portfolio/projects/pyrant.html",
   "services/index.html",
   "website-studio/index.html",
   "about/index.html",
@@ -125,6 +126,7 @@ if (exists("try/try.js")) fail("Old simulated demo JavaScript try/try.js still e
 
 if (!exists("assets/apps/trade-core.png")) fail("Trade Core icon missing.");
 if (!exists("assets/apps/morsebound.png")) fail("Morsebound icon missing.");
+if (!exists("assets/apps/pyrant.png")) fail("Pyrant icon missing.");
 if (!exists("assets/apps/ette-planner.png")) fail("ETTE Planner icon missing.");
 
 if (exists("try/index.html")) {
@@ -334,7 +336,8 @@ for (const p of [
   "portfolio/projects/trade-core.html",
   "portfolio/projects/trade-core-custom-business.html",
   "portfolio/projects/morsebound.html",
-  "portfolio/projects/ette-planner.html"
+  "portfolio/projects/ette-planner.html",
+  "portfolio/projects/pyrant.html"
 ]) {
   if (exists(p) && !read(p).includes('class="skip-link"')) {
     fail(`Accessible skip link class missing from ${p}`);

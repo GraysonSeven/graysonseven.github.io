@@ -17,6 +17,7 @@ const pages=[
   ["portfolio/projects/trade-core-custom-business.html","https://icharles.pages.dev/portfolio/projects/trade-core-custom-business.html"],
   ["portfolio/projects/morsebound.html","https://icharles.pages.dev/portfolio/projects/morsebound.html"],
   ["portfolio/projects/ette-planner.html","https://icharles.pages.dev/portfolio/projects/ette-planner.html"],
+  ["portfolio/projects/pyrant.html","https://icharles.pages.dev/portfolio/projects/pyrant.html"],
   ["privacy/index.html","https://icharles.pages.dev/privacy/"]
 ];
 
@@ -63,7 +64,8 @@ for(const [file,url] of pages){
     "/portfolio/projects/trade-core.html",
     "/portfolio/projects/trade-core-custom-business.html",
     "/portfolio/projects/morsebound.html",
-    "/portfolio/projects/ette-planner.html"
+    "/portfolio/projects/ette-planner.html",
+    "/portfolio/projects/pyrant.html"
   ];
   for(const href of requiredDiscoveryLinks){
     const doubleQuoted='href="'+href+'"';

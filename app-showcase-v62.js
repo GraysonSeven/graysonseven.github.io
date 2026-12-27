@@ -79,7 +79,7 @@
   };
 
   const buildTry = appsById => {
-    document.querySelectorAll("[data-showcase-app]").forEach(host => {
+    document.querySelectorAll("[data-showcase-app]:not(main)").forEach(host => {
       if (host.querySelector(".v62-app-showcase")) return;
       const app = appsById.get(host.dataset.showcaseApp);
       if (!app?.screens?.length) return;

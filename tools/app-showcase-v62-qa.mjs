@@ -48,7 +48,8 @@ for(const pair of [
 const cases={
   "portfolio/projects/trade-core.html":"trade-core",
   "portfolio/projects/morsebound.html":"morsebound",
-  "portfolio/projects/ette-planner.html":"ette-planner"
+  "portfolio/projects/ette-planner.html":"ette-planner",
+  "portfolio/projects/pyrant.html":"pyrant"
 };
 for(const [rel,id] of Object.entries(cases)){
   if(!exists(rel)) fail(`Case study missing: ${rel}`);
